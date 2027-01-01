@@ -1,0 +1,13 @@
+node_modules/
+
+# Exported chats: private, never commit
+data*/
+data*.zip
+
+# Saved WhatsApp login
+user-data/
+auth.json
+
+# Local tools
+.DS_Store
+.refact/
